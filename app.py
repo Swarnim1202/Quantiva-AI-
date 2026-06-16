@@ -6,7 +6,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 
 # ---------------- PAGE CONFIG ----------------
-st.set_page_config(page_title="FinDash Pro", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="Quantiva-AI-", layout="wide", initial_sidebar_state="expanded")
 
 # ---------------- STYLING ----------------
 st.markdown("""
@@ -337,8 +337,8 @@ def format_kpi(val):
 with st.sidebar:
     st.markdown("""
     <div class='slide-up' style='display: flex; align-items: center; margin-bottom: 32px; padding-top: 8px;'>
-        <div style='background: linear-gradient(135deg, #3B82F6, #2563EB); color: white; width: 36px; height: 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 12px; box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);'>FD</div>
-        <h1 style='font-size: 22px; font-weight: 700; margin: 0; background: linear-gradient(to right, #F8FAFC, #94A3B8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;'>FinDash Pro</h1>
+        <div style='background: linear-gradient(135deg, #3B82F6, #2563EB); color: white; width: 36px; height: 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 12px; box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);'>QA</div>
+        <h1 style='font-size: 22px; font-weight: 700; margin: 0; background: linear-gradient(to right, #F8FAFC, #94A3B8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;'>Quantiva-AI-</h1>
     </div>
     """, unsafe_allow_html=True)
 

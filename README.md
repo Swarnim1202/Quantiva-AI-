@@ -1,6 +1,6 @@
-# FinDash Pro - Enterprise Financial Dashboard
+# Quantiva-AI- - Enterprise Financial Dashboard
 
-FinDash Pro is an advanced, AI-powered financial dashboard designed to automatically analyze financial documents (PDFs and Excel files), extract core metrics (KPIs), generate visual analytics, and provide a secure, interactive intelligence hub for asking questions about your data.
+Quantiva-AI- is an advanced, AI-powered financial dashboard designed to automatically analyze financial documents (PDFs and Excel files), extract core metrics (KPIs), generate visual analytics, and provide a secure, interactive intelligence hub for asking questions about your data.
 
 It features a sleek, premium, "glassmorphism" user interface using **Streamlit** and a robust, high-performance backend powered by **FastAPI**, **FAISS**, and **Groq (LLaMA 3.1)**.
 
